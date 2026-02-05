@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prompt Engineering Playground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+  <h1>Prompt Engineering Playground</h1>
+  <p class="subtitle">Corporate GenAI Lab</p>
+
+  <div class="controls">
+    <select id="promptType">
+      <option value="role">Role Based Prompt</option>
+      <option value="fewshot">Few Shot Prompt</option>
+      <option value="cot">Chain of Thought</option>
+      <option value="structured">Structured Output</option>
+    </select>
+
+    <textarea id="taskInput" placeholder="Enter your task... (e.g. Write an apology email to an angry customer)"></textarea>
+    <input
+  type="password"
+  id="apiKeyInput"
+  placeholder="Enter your OpenAI / OpenRouter API Key"
+/>
+
+
+    <button id="generateBtn">Generate</button>
+  </div>
+
+  <div class="output-grid">
+    <div class="card bad">
+      <h3>❌ Bad Prompt</h3>
+      <pre id="badPrompt"></pre>
+    </div>
+
+    <div class="card good">
+      <h3>✅ Optimized Prompt</h3>
+      <pre id="goodPrompt"></pre>
+    </div>
+
+    <div class="card response">
+      <h3>🤖 AI Response</h3>
+      <pre id="aiResponse"></pre>
+    </div>
+
+    <div class="card explain">
+      <h3>🧠 Why This Prompt Is Better</h3>
+      <pre id="explanation"></pre>
+    </div>
+  </div>
+</div>
+
+<script src="prompts.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
+
